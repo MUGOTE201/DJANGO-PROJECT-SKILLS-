@@ -8,4 +8,4 @@ software engineering
 <img width="974" height="525" alt="django step 4" src="https://github.com/user-attachments/assets/72270e71-2417-4a80-a4af-52f007da6104" />
 <img width="797" height="516" alt="django step 5" src="https://github.com/user-attachments/assets/6bee6b9e-6c9b-415b-847d-ceeff6ca915f" />
 <img width="1039" height="376" alt="django step 6" src="https://github.com/user-attachments/assets/f693d8fe-630e-44f8-91c3-6ee143654f8d" />
-<img width="1033" height="807" alt="django step3" src="https://github.com/user-attachments/assets/9ea2d391-9e33-42ce-9c82-be37054483eb" />
+
